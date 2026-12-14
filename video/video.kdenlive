@@ -1,6 +1,754 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mlt LC_NUMERIC="C" producer="main_bin" version="7.42.0">
  <profile colorspace="709" description="HD 1080p 60 fps" display_aspect_den="9" display_aspect_num="16" frame_rate_den="1" frame_rate_num="60" height="1080" progressive="1" sample_aspect_den="1" sample_aspect_num="1" width="1920"/>
+ <chain id="chain20" out="00:14:07.400">
+  <property name="length">50845</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/THE FINALS Gameplay.mp4</property>
+  <property name="mlt_service">avformat-novalidate</property>
+  <property name="meta.media.nb_streams">2</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">59.9401</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.width">1920</property>
+  <property name="meta.media.0.codec.height">1080</property>
+  <property name="meta.media.0.codec.rotate">0</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.color_trc">1</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">5414566</property>
+  <property name="meta.attr.0.stream.handler_name.markup">ISO Media file produced by Google Inc.</property>
+  <property name="meta.media.1.stream.type">audio</property>
+  <property name="meta.media.1.codec.sample_fmt">fltp</property>
+  <property name="meta.media.1.codec.sample_rate">44100</property>
+  <property name="meta.media.1.codec.channels">2</property>
+  <property name="meta.media.1.codec.layout">stereo</property>
+  <property name="meta.media.1.codec.name">aac</property>
+  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
+  <property name="meta.media.1.codec.bit_rate">127999</property>
+  <property name="meta.attr.1.stream.language.markup">eng</property>
+  <property name="meta.attr.1.stream.handler_name.markup">ISO Media file produced by Google Inc.</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="format">3</property>
+  <property name="audio_index">1</property>
+  <property name="video_index">0</property>
+  <property name="vstream">0</property>
+  <property name="meta.media.frame_rate_num">60000</property>
+  <property name="meta.media.frame_rate_den">1001</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.color_trc">1</property>
+  <property name="meta.media.has_b_frames">1</property>
+  <property name="meta.media.width">1920</property>
+  <property name="meta.media.height">1080</property>
+  <property name="meta.media.aspect_ratio">1</property>
+  <property name="meta.media.color_range">mpeg</property>
+  <property name="astream">0</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">4</property>
+  <property name="kdenlive:control_uuid">{8cc20e91-e167-41e4-a0e1-16134cd2d32b}</property>
+  <property name="mute_on_pause">0</property>
+  <property name="kdenlive:clip_type">0</property>
+  <property name="kdenlive:file_size">588390058</property>
+  <property name="kdenlive:file_hash">3af5854b2dab4d96283b4006397a4856</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:record_start_frame_1">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">5554 kb/s</property>
+  <property name="kdenlive:monitorPosition">54</property>
+ </chain>
+ <chain id="chain21" out="00:00:12.167">
+  <property name="length">731</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc1.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">5</property>
+  <property name="kdenlive:control_uuid">{9f9b4282-19fd-4d03-9e1c-2d5cc6044157}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">195693</property>
+  <property name="kdenlive:file_hash">d0f8d1bfae29d1f6df4615691a68a325</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <property name="kdenlive:monitorPosition">147</property>
+ </chain>
+ <chain id="chain22" out="00:00:18.750">
+  <property name="length">1126</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc2.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">6</property>
+  <property name="kdenlive:control_uuid">{9a5f0489-a620-4de4-a028-54e8cc8239d8}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">301293</property>
+  <property name="kdenlive:file_hash">a66af0c24980d23dc893d4e1ab4a6570</property>
+ </chain>
+ <chain id="chain23" out="00:00:12.933">
+  <property name="length">777</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc3.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">7</property>
+  <property name="kdenlive:control_uuid">{f9d75bfd-f186-40c6-9bec-84c7856e5e14}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">207981</property>
+  <property name="kdenlive:file_hash">c7e7d16dceff8e391a7ca2999ea6f42b</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain24" out="00:00:24.750">
+  <property name="length">1486</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc4.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">8</property>
+  <property name="kdenlive:control_uuid">{9c5ee44c-d9d9-46c3-a7ef-cf1ebdebaf7e}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">396909</property>
+  <property name="kdenlive:file_hash">f765995fd375bd793a0bf7113357ce1b</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain25" out="00:00:28.150">
+  <property name="length">1690</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc5.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">9</property>
+  <property name="kdenlive:control_uuid">{57d319ef-2816-4600-bfea-611dc0b1037f}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">451437</property>
+  <property name="kdenlive:file_hash">9d0ae29281ddcf63b1be1ae1012ddece</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain28" out="00:00:10.700">
+  <property name="length">643</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc8.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">12</property>
+  <property name="kdenlive:control_uuid">{e6740b3e-2bff-4bca-bc58-9f0205cbac7b}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">172269</property>
+  <property name="kdenlive:file_hash">c81d842c2032b80acd5c4067b38922ef</property>
+ </chain>
+ <chain id="chain29" out="00:00:16.200">
+  <property name="length">973</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc9.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">13</property>
+  <property name="kdenlive:control_uuid">{5e415065-4700-4971-be07-e75557357748}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">260205</property>
+  <property name="kdenlive:file_hash">9c4d4234c8dd040298fab56eb0b9b3a2</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain30" out="00:00:13.367">
+  <property name="length">803</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc10.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">14</property>
+  <property name="kdenlive:control_uuid">{dfe46412-2fa2-4775-a6b4-2ecccb833d60}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">214893</property>
+  <property name="kdenlive:file_hash">fcab2f9ecdb2d1ec7c1436ea27faeebb</property>
+ </chain>
+ <chain id="chain31" out="00:00:11.183">
+  <property name="length">672</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc11.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">15</property>
+  <property name="kdenlive:control_uuid">{6514fbaf-9d55-4861-9ffb-4dda80d54907}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">179949</property>
+  <property name="kdenlive:file_hash">848414b78e2549e260cee9ad96b0c5ca</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain32" out="00:00:08.667">
+  <property name="length">521</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc12.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">16</property>
+  <property name="kdenlive:control_uuid">{832da9e7-c8d1-4b89-8403-386be339ae26}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">139629</property>
+  <property name="kdenlive:file_hash">cab28f58d9ab126d2cb0cbe5fb8678a0</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <filter id="filter15">
+   <property name="iec_scale">0</property>
+   <property name="prefix">meta.audio.track.-1.audio_level.</property>
+   <property name="mlt_service">audiolevel</property>
+   <property name="internal_added">237</property>
+  </filter>
+ </chain>
+ <chain id="chain33" out="00:00:14.317">
+  <property name="length">860</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc13.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">17</property>
+  <property name="kdenlive:control_uuid">{3eaf51d8-ba33-4d87-a58d-589338b7e57b}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">230253</property>
+  <property name="kdenlive:file_hash">03604cecbf8a5e6b3a078fe291291943</property>
+ </chain>
+ <chain id="chain34" out="00:00:18.750">
+  <property name="length">1126</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/output/sc2.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">128000</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">18</property>
+  <property name="kdenlive:control_uuid">{d82fc927-4faa-46bb-be5a-c6cb3a42e858}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">301293</property>
+  <property name="kdenlive:file_hash">a66af0c24980d23dc893d4e1ab4a6570</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain35" out="00:01:17.983">
+  <property name="length">4680</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Music/Fireworks.mp3</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">audio</property>
+  <property name="meta.media.0.codec.sample_fmt">fltp</property>
+  <property name="meta.media.0.codec.sample_rate">48000</property>
+  <property name="meta.media.0.codec.channels">2</property>
+  <property name="meta.media.0.codec.layout">stereo</property>
+  <property name="meta.media.0.codec.name">mp3float</property>
+  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+  <property name="meta.media.0.codec.bit_rate">140858</property>
+  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
+  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
+  <property name="seekable">1</property>
+  <property name="audio_index">0</property>
+  <property name="video_index">-1</property>
+  <property name="astream">0</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">19</property>
+  <property name="kdenlive:control_uuid">{f728a667-9f44-47fb-af09-ff6224ec101f}</property>
+  <property name="kdenlive:clip_type">1</property>
+  <property name="kdenlive:file_size">1373829</property>
+  <property name="kdenlive:file_hash">409491d3668f8c5715aeaae2f4bc4514</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">141 kb/s</property>
+  <property name="kdenlive:monitorPosition">66</property>
+ </chain>
+ <chain id="chain36" out="00:00:22.333">
+  <property name="length">1341</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/sc6-7.mp4</property>
+  <property name="mlt_service">avformat-novalidate</property>
+  <property name="meta.media.nb_streams">2</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">60</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.width">1920</property>
+  <property name="meta.media.0.codec.height">1080</property>
+  <property name="meta.media.0.codec.rotate">0</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.color_trc">1</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">34364</property>
+  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:30:25.000000Z</property>
+  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
+  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
+  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
+  <property name="meta.media.1.stream.type">audio</property>
+  <property name="meta.media.1.codec.sample_fmt">fltp</property>
+  <property name="meta.media.1.codec.sample_rate">48000</property>
+  <property name="meta.media.1.codec.channels">2</property>
+  <property name="meta.media.1.codec.layout">stereo</property>
+  <property name="meta.media.1.codec.name">aac</property>
+  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
+  <property name="meta.media.1.codec.bit_rate">192000</property>
+  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:30:25.000000Z</property>
+  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
+  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
+  <property name="meta.attr.major_brand.markup">iso4</property>
+  <property name="meta.attr.minor_version.markup">0</property>
+  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
+  <property name="meta.attr.creation_time.markup">2026-12-14T23:30:25.000000Z</property>
+  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="format">3</property>
+  <property name="audio_index">1</property>
+  <property name="video_index">0</property>
+  <property name="vstream">0</property>
+  <property name="meta.media.frame_rate_num">60</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.color_trc">1</property>
+  <property name="meta.media.has_b_frames">2</property>
+  <property name="meta.media.width">1920</property>
+  <property name="meta.media.height">1080</property>
+  <property name="meta.media.aspect_ratio">1</property>
+  <property name="meta.media.color_range">mpeg</property>
+  <property name="astream">0</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">20</property>
+  <property name="kdenlive:control_uuid">{c130a612-841f-4243-8ac4-c6b090d6ec13}</property>
+  <property name="mute_on_pause">0</property>
+  <property name="kdenlive:clip_type">0</property>
+  <property name="kdenlive:file_size">671954</property>
+  <property name="kdenlive:file_hash">08a35243e3a928449677b6a480c5b46d</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:record_start_frame_1">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">240 kb/s</property>
+  <property name="kdenlive:monitorPosition">54</property>
+  <filter id="filter0">
+   <property name="iec_scale">0</property>
+   <property name="prefix">meta.audio.track.-1.audio_level.</property>
+   <property name="mlt_service">audiolevel</property>
+   <property name="internal_added">237</property>
+  </filter>
+ </chain>
+ <chain id="chain37" out="00:00:10.717">
+  <property name="length">644</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/sc8.mp4</property>
+  <property name="mlt_service">avformat-novalidate</property>
+  <property name="meta.media.nb_streams">2</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">60</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.width">1920</property>
+  <property name="meta.media.0.codec.height">1080</property>
+  <property name="meta.media.0.codec.rotate">0</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.color_trc">1</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">34934</property>
+  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:02:14.000000Z</property>
+  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
+  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
+  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
+  <property name="meta.media.1.stream.type">audio</property>
+  <property name="meta.media.1.codec.sample_fmt">fltp</property>
+  <property name="meta.media.1.codec.sample_rate">48000</property>
+  <property name="meta.media.1.codec.channels">2</property>
+  <property name="meta.media.1.codec.layout">stereo</property>
+  <property name="meta.media.1.codec.name">aac</property>
+  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
+  <property name="meta.media.1.codec.bit_rate">192000</property>
+  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:02:14.000000Z</property>
+  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
+  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
+  <property name="meta.attr.major_brand.markup">iso4</property>
+  <property name="meta.attr.minor_version.markup">0</property>
+  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
+  <property name="meta.attr.creation_time.markup">2026-12-14T23:02:14.000000Z</property>
+  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="format">3</property>
+  <property name="audio_index">1</property>
+  <property name="video_index">0</property>
+  <property name="vstream">0</property>
+  <property name="meta.media.frame_rate_num">60</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.color_trc">1</property>
+  <property name="meta.media.has_b_frames">2</property>
+  <property name="meta.media.width">1920</property>
+  <property name="meta.media.height">1080</property>
+  <property name="meta.media.aspect_ratio">1</property>
+  <property name="meta.media.color_range">mpeg</property>
+  <property name="astream">0</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">21</property>
+  <property name="kdenlive:control_uuid">{3ebf3869-25be-4762-be4e-e79480e61875}</property>
+  <property name="mute_on_pause">0</property>
+  <property name="kdenlive:clip_type">0</property>
+  <property name="kdenlive:file_size">324849</property>
+  <property name="kdenlive:file_hash">bd10a0ed3921fed1f865142d9b9e64de</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:record_start_frame_1">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">242 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain38" out="00:00:16.217">
+  <property name="length">974</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/sc9.mp4</property>
+  <property name="mlt_service">avformat-novalidate</property>
+  <property name="meta.media.nb_streams">2</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">60</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.width">1920</property>
+  <property name="meta.media.0.codec.height">1080</property>
+  <property name="meta.media.0.codec.rotate">0</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.color_trc">1</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">34478</property>
+  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:02:47.000000Z</property>
+  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
+  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
+  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
+  <property name="meta.media.1.stream.type">audio</property>
+  <property name="meta.media.1.codec.sample_fmt">fltp</property>
+  <property name="meta.media.1.codec.sample_rate">48000</property>
+  <property name="meta.media.1.codec.channels">2</property>
+  <property name="meta.media.1.codec.layout">stereo</property>
+  <property name="meta.media.1.codec.name">aac</property>
+  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
+  <property name="meta.media.1.codec.bit_rate">192000</property>
+  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:02:47.000000Z</property>
+  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
+  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
+  <property name="meta.attr.major_brand.markup">iso4</property>
+  <property name="meta.attr.minor_version.markup">0</property>
+  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
+  <property name="meta.attr.creation_time.markup">2026-12-14T23:02:47.000000Z</property>
+  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="format">3</property>
+  <property name="audio_index">1</property>
+  <property name="video_index">0</property>
+  <property name="vstream">0</property>
+  <property name="meta.media.frame_rate_num">60</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.color_trc">1</property>
+  <property name="meta.media.has_b_frames">2</property>
+  <property name="meta.media.width">1920</property>
+  <property name="meta.media.height">1080</property>
+  <property name="meta.media.aspect_ratio">1</property>
+  <property name="meta.media.color_range">mpeg</property>
+  <property name="astream">0</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">22</property>
+  <property name="kdenlive:control_uuid">{7f170d54-e73f-440f-9d1a-cd609a54983b}</property>
+  <property name="mute_on_pause">0</property>
+  <property name="kdenlive:clip_type">0</property>
+  <property name="kdenlive:file_size">488902</property>
+  <property name="kdenlive:file_hash">a72996936322487ad3124f7e32e9f610</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:record_start_frame_1">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">240 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
+ <chain id="chain39" out="00:00:13.383">
+  <property name="length">804</property>
+  <property name="eof">pause</property>
+  <property name="resource">/home/wnxn/Videos/OBS/sc10.mp4</property>
+  <property name="mlt_service">avformat-novalidate</property>
+  <property name="meta.media.nb_streams">2</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">60</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.width">1920</property>
+  <property name="meta.media.0.codec.height">1080</property>
+  <property name="meta.media.0.codec.rotate">0</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.color_trc">1</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">34791</property>
+  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:05:42.000000Z</property>
+  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
+  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
+  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
+  <property name="meta.media.1.stream.type">audio</property>
+  <property name="meta.media.1.codec.sample_fmt">fltp</property>
+  <property name="meta.media.1.codec.sample_rate">48000</property>
+  <property name="meta.media.1.codec.channels">2</property>
+  <property name="meta.media.1.codec.layout">stereo</property>
+  <property name="meta.media.1.codec.name">aac</property>
+  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
+  <property name="meta.media.1.codec.bit_rate">192000</property>
+  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:05:42.000000Z</property>
+  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
+  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
+  <property name="meta.attr.major_brand.markup">iso4</property>
+  <property name="meta.attr.minor_version.markup">0</property>
+  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
+  <property name="meta.attr.creation_time.markup">2026-12-14T23:05:42.000000Z</property>
+  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="format">3</property>
+  <property name="audio_index">1</property>
+  <property name="video_index">0</property>
+  <property name="vstream">0</property>
+  <property name="meta.media.frame_rate_num">60</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.color_trc">1</property>
+  <property name="meta.media.has_b_frames">2</property>
+  <property name="meta.media.width">1920</property>
+  <property name="meta.media.height">1080</property>
+  <property name="meta.media.aspect_ratio">1</property>
+  <property name="meta.media.color_range">mpeg</property>
+  <property name="astream">0</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">23</property>
+  <property name="kdenlive:control_uuid">{47cea9fe-4176-4f64-9789-050e92efbf53}</property>
+  <property name="mute_on_pause">0</property>
+  <property name="kdenlive:clip_type">0</property>
+  <property name="kdenlive:file_size">404655</property>
+  <property name="kdenlive:file_hash">7c42281d531a0bea7aa4254ee61295bd</property>
+  <property name="kdenlive:record_start_frame">-1</property>
+  <property name="kdenlive:record_start_frame_1">-1</property>
+  <property name="kdenlive:kextractor">1</property>
+  <property name="kdenlive:meta.extractor.Bitrate:">241 kb/s</property>
+  <property name="kdenlive:monitorPosition">0</property>
+ </chain>
  <producer id="producer0" in="00:00:00.000" out="00:07:41.267">
   <property name="length">2147483647</property>
   <property name="eof">continue</property>
@@ -21,7 +769,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">32</property>
+  <property name="kdenlive:id">19</property>
   <property name="kdenlive:control_uuid">{f728a667-9f44-47fb-af09-ff6224ec101f}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">1373829</property>
@@ -46,10 +794,10 @@
   <property name="set.test_image">1</property>
  </chain>
  <playlist id="playlist0">
+  <property name="kdenlive:audio_track">1</property>
   <entry in="00:00:00.000" out="00:01:17.983" producer="chain0">
-   <property name="kdenlive:id">32</property>
-   <property name="kdenlive:activeeffect">0</property>
-   <filter id="filter0">
+   <property name="kdenlive:id">19</property>
+   <filter id="filter1">
     <property name="window">75</property>
     <property name="max_gain">20dB</property>
     <property name="level">00:00:00.000=0;00:00:27.433=-11</property>
@@ -60,14 +808,19 @@
    </filter>
   </entry>
  </playlist>
- <playlist id="playlist1"/>
+ <playlist id="playlist1">
+  <property name="kdenlive:audio_track">1</property>
+ </playlist>
  <tractor id="tractor0" in="00:00:00.000" out="00:01:17.983">
   <property name="kdenlive:audio_track">1</property>
   <property name="kdenlive:trackheight">75</property>
   <property name="kdenlive:timeline_active">1</property>
-  <track hide="video" producer="playlist0"/>
-  <track hide="video" producer="playlist1"/>
-  <filter id="filter1">
+  <property name="kdenlive:collapsed">0</property>
+  <property name="kdenlive:thumbs_format"/>
+  <property name="kdenlive:audio_rec"/>
+  <track hide="both" producer="playlist0"/>
+  <track hide="both" producer="playlist1"/>
+  <filter id="filter2">
    <property name="window">75</property>
    <property name="max_gain">20dB</property>
    <property name="level">-24.2265</property>
@@ -75,16 +828,16 @@
    <property name="mlt_service">volume</property>
    <property name="internal_added">237</property>
   </filter>
-  <filter id="filter2">
+  <filter id="filter3">
    <property name="channel">-1</property>
    <property name="mlt_service">panner</property>
    <property name="internal_added">237</property>
    <property name="start">0.5</property>
    <property name="disable">1</property>
   </filter>
-  <filter id="filter3">
+  <filter id="filter4">
    <property name="iec_scale">0</property>
-   <property name="prefix">meta.audio.track.63.audio_level.</property>
+   <property name="prefix">meta.audio.track.1.audio_level.</property>
    <property name="mlt_service">audiolevel</property>
    <property name="internal_added">237</property>
    <property name="disable">1</property>
@@ -100,7 +853,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">18</property>
+  <property name="kdenlive:id">5</property>
   <property name="kdenlive:control_uuid">{9f9b4282-19fd-4d03-9e1c-2d5cc6044157}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">195693</property>
@@ -134,7 +887,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">31</property>
+  <property name="kdenlive:id">18</property>
   <property name="kdenlive:control_uuid">{d82fc927-4faa-46bb-be5a-c6cb3a42e858}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">301293</property>
@@ -166,7 +919,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">20</property>
+  <property name="kdenlive:id">7</property>
   <property name="kdenlive:control_uuid">{f9d75bfd-f186-40c6-9bec-84c7856e5e14}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">207981</property>
@@ -200,7 +953,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">21</property>
+  <property name="kdenlive:id">8</property>
   <property name="kdenlive:control_uuid">{9c5ee44c-d9d9-46c3-a7ef-cf1ebdebaf7e}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">396909</property>
@@ -234,7 +987,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">22</property>
+  <property name="kdenlive:id">9</property>
   <property name="kdenlive:control_uuid">{57d319ef-2816-4600-bfea-611dc0b1037f}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">451437</property>
@@ -270,7 +1023,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">34</property>
+  <property name="kdenlive:id">21</property>
   <property name="kdenlive:control_uuid">{3ebf3869-25be-4762-be4e-e79480e61875}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -340,7 +1093,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">35</property>
+  <property name="kdenlive:id">22</property>
   <property name="kdenlive:control_uuid">{7f170d54-e73f-440f-9d1a-cd609a54983b}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -410,7 +1163,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">36</property>
+  <property name="kdenlive:id">23</property>
   <property name="kdenlive:control_uuid">{47cea9fe-4176-4f64-9789-050e92efbf53}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -478,7 +1231,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">28</property>
+  <property name="kdenlive:id">15</property>
   <property name="kdenlive:control_uuid">{6514fbaf-9d55-4861-9ffb-4dda80d54907}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">179949</property>
@@ -512,7 +1265,7 @@
   <property name="video_index">-1</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">29</property>
+  <property name="kdenlive:id">16</property>
   <property name="kdenlive:control_uuid">{832da9e7-c8d1-4b89-8403-386be339ae26}</property>
   <property name="kdenlive:clip_type">1</property>
   <property name="kdenlive:file_size">139629</property>
@@ -539,48 +1292,48 @@
  <playlist id="playlist2">
   <property name="kdenlive:audio_track">1</property>
   <entry in="00:00:01.233" out="00:00:08.733" producer="chain1">
-   <property name="kdenlive:id">18</property>
+   <property name="kdenlive:id">5</property>
   </entry>
   <entry in="00:00:09.050" out="00:00:11.683" producer="chain1">
-   <property name="kdenlive:id">18</property>
+   <property name="kdenlive:id">5</property>
   </entry>
   <entry in="00:00:00.450" out="00:00:18.183" producer="chain2">
-   <property name="kdenlive:id">31</property>
+   <property name="kdenlive:id">18</property>
   </entry>
   <blank length="00:00:01.900"/>
   <entry in="00:00:01.117" out="00:00:12.250" producer="chain3">
-   <property name="kdenlive:id">20</property>
+   <property name="kdenlive:id">7</property>
   </entry>
   <entry in="00:00:00.917" out="00:00:02.183" producer="chain4">
-   <property name="kdenlive:id">21</property>
+   <property name="kdenlive:id">8</property>
   </entry>
   <entry in="00:00:02.567" out="00:00:24.333" producer="chain4">
-   <property name="kdenlive:id">21</property>
+   <property name="kdenlive:id">8</property>
   </entry>
   <entry in="00:00:00.950" out="00:00:10.483" producer="chain5">
-   <property name="kdenlive:id">22</property>
+   <property name="kdenlive:id">9</property>
   </entry>
   <entry in="00:00:10.950" out="00:00:25.517" producer="chain5">
-   <property name="kdenlive:id">22</property>
+   <property name="kdenlive:id">9</property>
   </entry>
   <entry in="00:00:26.400" out="00:00:27.500" producer="chain5">
-   <property name="kdenlive:id">22</property>
+   <property name="kdenlive:id">9</property>
   </entry>
   <blank length="00:00:19.567"/>
   <entry in="00:00:00.000" out="00:00:09.950" producer="chain6">
-   <property name="kdenlive:id">34</property>
+   <property name="kdenlive:id">21</property>
   </entry>
   <entry in="00:00:01.150" out="00:00:15.433" producer="chain7">
-   <property name="kdenlive:id">35</property>
+   <property name="kdenlive:id">22</property>
   </entry>
   <entry in="00:00:01.817" out="00:00:12.550" producer="chain8">
-   <property name="kdenlive:id">36</property>
+   <property name="kdenlive:id">23</property>
   </entry>
   <entry in="00:00:01.367" out="00:00:11.183" producer="chain9">
-   <property name="kdenlive:id">28</property>
+   <property name="kdenlive:id">15</property>
   </entry>
   <entry in="00:00:01.117" out="00:00:08.667" producer="chain10">
-   <property name="kdenlive:id">29</property>
+   <property name="kdenlive:id">16</property>
   </entry>
  </playlist>
  <playlist id="playlist3">
@@ -595,7 +1348,7 @@
   <property name="kdenlive:audio_rec"/>
   <track hide="video" producer="playlist2"/>
   <track hide="video" producer="playlist3"/>
-  <filter id="filter4">
+  <filter id="filter5">
    <property name="window">75</property>
    <property name="max_gain">20dB</property>
    <property name="level">7.60093</property>
@@ -603,16 +1356,16 @@
    <property name="mlt_service">volume</property>
    <property name="internal_added">237</property>
   </filter>
-  <filter id="filter5">
+  <filter id="filter6">
    <property name="channel">-1</property>
    <property name="mlt_service">panner</property>
    <property name="internal_added">237</property>
    <property name="start">0.5</property>
    <property name="disable">1</property>
   </filter>
-  <filter id="filter6">
+  <filter id="filter7">
    <property name="iec_scale">0</property>
-   <property name="prefix">meta.audio.track.1.audio_level.</property>
+   <property name="prefix">meta.audio.track.3.audio_level.</property>
    <property name="mlt_service">audiolevel</property>
    <property name="internal_added">237</property>
    <property name="disable">1</property>
@@ -698,7 +1451,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">33</property>
+  <property name="kdenlive:id">20</property>
   <property name="kdenlive:control_uuid">{c130a612-841f-4243-8ac4-c6b090d6ec13}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -763,7 +1516,7 @@
   <property name="kdenlive:audio_track">1</property>
   <entry in="00:03:03.867" out="00:03:13.567" producer="chain11">
    <property name="kdenlive:id">4</property>
-   <filter id="filter7">
+   <filter id="filter8">
     <property name="window">75</property>
     <property name="max_gain">20dB</property>
     <property name="level">00:03:03.867=-100</property>
@@ -775,7 +1528,7 @@
   </entry>
   <blank length="00:01:19.567"/>
   <entry in="00:00:01.033" out="00:00:22.333" producer="chain12">
-   <property name="kdenlive:id">33</property>
+   <property name="kdenlive:id">20</property>
   </entry>
  </playlist>
  <chain id="chain13" out="00:14:07.400">
@@ -851,7 +1604,7 @@
   <blank length="00:00:08.717"/>
   <entry in="00:08:05.467" out="00:08:26.550" producer="chain13">
    <property name="kdenlive:id">4</property>
-   <filter id="filter8">
+   <filter id="filter9">
     <property name="window">75</property>
     <property name="max_gain">20dB</property>
     <property name="level">00:08:05.467=-100</property>
@@ -887,7 +1640,7 @@
    <property name="accepts_blanks">1</property>
    <property name="reverse">0</property>
   </transition>
-  <filter id="filter9">
+  <filter id="filter10">
    <property name="window">75</property>
    <property name="max_gain">20dB</property>
    <property name="level">6.99637</property>
@@ -895,16 +1648,16 @@
    <property name="mlt_service">volume</property>
    <property name="internal_added">237</property>
   </filter>
-  <filter id="filter10">
+  <filter id="filter11">
    <property name="channel">-1</property>
    <property name="mlt_service">panner</property>
    <property name="internal_added">237</property>
    <property name="start">0.5</property>
    <property name="disable">1</property>
   </filter>
-  <filter id="filter11">
+  <filter id="filter12">
    <property name="iec_scale">0</property>
-   <property name="prefix">meta.audio.track.2.audio_level.</property>
+   <property name="prefix">meta.audio.track.18.audio_level.</property>
    <property name="mlt_service">audiolevel</property>
    <property name="internal_added">237</property>
    <property name="disable">1</property>
@@ -990,7 +1743,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">33</property>
+  <property name="kdenlive:id">20</property>
   <property name="kdenlive:control_uuid">{c130a612-841f-4243-8ac4-c6b090d6ec13}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -1054,11 +1807,10 @@
  <playlist id="playlist6">
   <entry in="00:03:03.867" out="00:03:13.567" producer="chain14">
    <property name="kdenlive:id">4</property>
-   <property name="kdenlive:activeeffect">0</property>
   </entry>
   <blank length="00:01:19.567"/>
   <entry in="00:00:01.033" out="00:00:22.333" producer="chain15">
-   <property name="kdenlive:id">33</property>
+   <property name="kdenlive:id">20</property>
   </entry>
  </playlist>
  <chain id="chain16" out="00:14:07.400">
@@ -1165,7 +1917,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">34</property>
+  <property name="kdenlive:id">21</property>
   <property name="kdenlive:control_uuid">{3ebf3869-25be-4762-be4e-e79480e61875}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -1235,7 +1987,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">35</property>
+  <property name="kdenlive:id">22</property>
   <property name="kdenlive:control_uuid">{7f170d54-e73f-440f-9d1a-cd609a54983b}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -1305,7 +2057,7 @@
   <property name="vstream">0</property>
   <property name="astream">0</property>
   <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">36</property>
+  <property name="kdenlive:id">23</property>
   <property name="kdenlive:control_uuid">{47cea9fe-4176-4f64-9789-050e92efbf53}</property>
   <property name="mute_on_pause">0</property>
   <property name="kdenlive:clip_type">0</property>
@@ -1366,13 +2118,13 @@
  <playlist id="playlist8">
   <blank length="00:01:48.850"/>
   <entry in="00:00:00.000" out="00:00:09.950" producer="chain17">
-   <property name="kdenlive:id">34</property>
+   <property name="kdenlive:id">21</property>
   </entry>
   <entry in="00:00:01.150" out="00:00:15.433" producer="chain18">
-   <property name="kdenlive:id">35</property>
+   <property name="kdenlive:id">22</property>
   </entry>
   <entry in="00:00:01.817" out="00:00:12.550" producer="chain19">
-   <property name="kdenlive:id">36</property>
+   <property name="kdenlive:id">23</property>
   </entry>
  </playlist>
  <playlist id="playlist9"/>
@@ -1396,27 +2148,28 @@
   <track hide="audio" producer="playlist10"/>
   <track hide="audio" producer="playlist11"/>
  </tractor>
- <tractor id="{4a9d5e90-81e9-43e0-aed9-90fc377c40df}" in="00:00:00.000" out="00:02:41.250">
-  <property name="kdenlive:uuid">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
-  <property name="kdenlive:clipname">Sequence 1</property>
-  <property name="kdenlive:sequenceproperties.hasAudio">1</property>
-  <property name="kdenlive:sequenceproperties.hasVideo">1</property>
-  <property name="kdenlive:sequenceproperties.activeTrack">1</property>
-  <property name="kdenlive:sequenceproperties.tracksCount">6</property>
-  <property name="kdenlive:sequenceproperties.documentuuid">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
-  <property name="kdenlive:control_uuid">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
+ <tractor id="tractor6" in="00:00:00.000" out="00:02:41.250">
   <property name="kdenlive:duration">00:02:41.267</property>
   <property name="kdenlive:maxduration">9676</property>
+  <property name="kdenlive:clipname">Sequence 1</property>
+  <property name="kdenlive:description"/>
+  <property name="kdenlive:uuid">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
   <property name="kdenlive:producer_type">17</property>
+  <property name="kdenlive:control_uuid">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
   <property name="kdenlive:id">3</property>
   <property name="kdenlive:clip_type">0</property>
-  <property name="kdenlive:file_size">0</property>
+  <property name="kdenlive:file_hash">6d19fead0ed1b5243592e57f939d668f</property>
   <property name="kdenlive:folderid">2</property>
+  <property name="kdenlive:sequenceproperties.activeTrack">0</property>
   <property name="kdenlive:sequenceproperties.audioTarget">1</property>
   <property name="kdenlive:sequenceproperties.disablepreview">0</property>
-  <property name="kdenlive:sequenceproperties.position">3495</property>
-  <property name="kdenlive:sequenceproperties.scrollPos">120</property>
+  <property name="kdenlive:sequenceproperties.documentuuid">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
+  <property name="kdenlive:sequenceproperties.hasAudio">1</property>
+  <property name="kdenlive:sequenceproperties.hasVideo">1</property>
+  <property name="kdenlive:sequenceproperties.position">3566</property>
+  <property name="kdenlive:sequenceproperties.scrollPos">0</property>
   <property name="kdenlive:sequenceproperties.tracks">5</property>
+  <property name="kdenlive:sequenceproperties.tracksCount">6</property>
   <property name="kdenlive:sequenceproperties.verticalzoom">1</property>
   <property name="kdenlive:sequenceproperties.videoTarget">2</property>
   <property name="kdenlive:sequenceproperties.zonein">0</property>
@@ -1606,7 +2359,7 @@
    <property name="accepts_blanks">1</property>
    <property name="sum">1</property>
   </transition>
-  <filter id="filter12">
+  <filter id="filter13">
    <property name="window">75</property>
    <property name="max_gain">20dB</property>
    <property name="channel_mask">-1</property>
@@ -1614,14 +2367,14 @@
    <property name="internal_added">237</property>
    <property name="disable">1</property>
   </filter>
-  <filter id="filter13">
+  <filter id="filter14">
    <property name="channel">-1</property>
    <property name="mlt_service">panner</property>
    <property name="internal_added">237</property>
    <property name="start">0.5</property>
    <property name="disable">1</property>
   </filter>
-  <filter id="filter14">
+  <filter id="filter16">
    <property name="iec_scale">0</property>
    <property name="prefix">meta.audio.track.-1.audio_level.</property>
    <property name="mlt_service">audiolevel</property>
@@ -1629,809 +2382,10 @@
    <property name="disable">1</property>
   </filter>
  </tractor>
- <chain id="chain20" out="00:14:07.400">
-  <property name="length">50845</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/THE FINALS Gameplay.mp4</property>
-  <property name="mlt_service">avformat-novalidate</property>
-  <property name="meta.media.nb_streams">2</property>
-  <property name="meta.media.0.stream.type">video</property>
-  <property name="meta.media.0.stream.frame_rate">59.9401</property>
-  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.width">1920</property>
-  <property name="meta.media.0.codec.height">1080</property>
-  <property name="meta.media.0.codec.rotate">0</property>
-  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
-  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.colorspace">709</property>
-  <property name="meta.media.0.codec.color_trc">1</property>
-  <property name="meta.media.0.codec.name">h264</property>
-  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
-  <property name="meta.media.0.codec.bit_rate">5414566</property>
-  <property name="meta.attr.0.stream.handler_name.markup">ISO Media file produced by Google Inc.</property>
-  <property name="meta.media.1.stream.type">audio</property>
-  <property name="meta.media.1.codec.sample_fmt">fltp</property>
-  <property name="meta.media.1.codec.sample_rate">44100</property>
-  <property name="meta.media.1.codec.channels">2</property>
-  <property name="meta.media.1.codec.layout">stereo</property>
-  <property name="meta.media.1.codec.name">aac</property>
-  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
-  <property name="meta.media.1.codec.bit_rate">127999</property>
-  <property name="meta.attr.1.stream.language.markup">eng</property>
-  <property name="meta.attr.1.stream.handler_name.markup">ISO Media file produced by Google Inc.</property>
-  <property name="meta.attr.major_brand.markup">isom</property>
-  <property name="meta.attr.minor_version.markup">512</property>
-  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="meta.media.sample_aspect_num">1</property>
-  <property name="meta.media.sample_aspect_den">1</property>
-  <property name="format">3</property>
-  <property name="audio_index">1</property>
-  <property name="video_index">0</property>
-  <property name="vstream">0</property>
-  <property name="meta.media.frame_rate_num">60000</property>
-  <property name="meta.media.frame_rate_den">1001</property>
-  <property name="meta.media.colorspace">709</property>
-  <property name="meta.media.color_trc">1</property>
-  <property name="meta.media.has_b_frames">1</property>
-  <property name="meta.media.width">1920</property>
-  <property name="meta.media.height">1080</property>
-  <property name="meta.media.aspect_ratio">1</property>
-  <property name="meta.media.color_range">mpeg</property>
-  <property name="astream">0</property>
-  <property name="meta.media.top_field_first">0</property>
-  <property name="meta.media.progressive">1</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">4</property>
-  <property name="kdenlive:control_uuid">{8cc20e91-e167-41e4-a0e1-16134cd2d32b}</property>
-  <property name="mute_on_pause">0</property>
-  <property name="kdenlive:clip_type">0</property>
-  <property name="kdenlive:file_size">588390058</property>
-  <property name="kdenlive:file_hash">3af5854b2dab4d96283b4006397a4856</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:record_start_frame_1">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">5554 kb/s</property>
-  <property name="kdenlive:monitorPosition">54</property>
- </chain>
- <chain id="chain21" out="00:00:12.167">
-  <property name="length">731</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc1.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">18</property>
-  <property name="kdenlive:control_uuid">{9f9b4282-19fd-4d03-9e1c-2d5cc6044157}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">195693</property>
-  <property name="kdenlive:file_hash">d0f8d1bfae29d1f6df4615691a68a325</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">147</property>
- </chain>
- <chain id="chain22" out="00:00:18.750">
-  <property name="length">1126</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc2.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">19</property>
-  <property name="kdenlive:control_uuid">{9a5f0489-a620-4de4-a028-54e8cc8239d8}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">301293</property>
-  <property name="kdenlive:file_hash">a66af0c24980d23dc893d4e1ab4a6570</property>
- </chain>
- <chain id="chain23" out="00:00:12.933">
-  <property name="length">777</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc3.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">20</property>
-  <property name="kdenlive:control_uuid">{f9d75bfd-f186-40c6-9bec-84c7856e5e14}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">207981</property>
-  <property name="kdenlive:file_hash">c7e7d16dceff8e391a7ca2999ea6f42b</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain24" out="00:00:24.750">
-  <property name="length">1486</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc4.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">21</property>
-  <property name="kdenlive:control_uuid">{9c5ee44c-d9d9-46c3-a7ef-cf1ebdebaf7e}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">396909</property>
-  <property name="kdenlive:file_hash">f765995fd375bd793a0bf7113357ce1b</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain25" out="00:00:28.150">
-  <property name="length">1690</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc5.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">22</property>
-  <property name="kdenlive:control_uuid">{57d319ef-2816-4600-bfea-611dc0b1037f}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">451437</property>
-  <property name="kdenlive:file_hash">9d0ae29281ddcf63b1be1ae1012ddece</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain26" out="00:00:26.567">
-  <property name="length">1595</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc6.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">23</property>
-  <property name="kdenlive:control_uuid">{e16030a7-3528-404d-9ea3-b961c9a84006}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">426093</property>
-  <property name="kdenlive:file_hash">55145135b6a58507a905174377a6a5a8</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain27" out="00:00:06.533">
-  <property name="length">393</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc7.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">24</property>
-  <property name="kdenlive:control_uuid">{0613bc3f-508d-401a-afad-bce7e0c73ff6}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">105453</property>
-  <property name="kdenlive:file_hash">ccb1435940eb1c72813e82bb47383955</property>
- </chain>
- <chain id="chain28" out="00:00:10.700">
-  <property name="length">643</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc8.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">25</property>
-  <property name="kdenlive:control_uuid">{e6740b3e-2bff-4bca-bc58-9f0205cbac7b}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">172269</property>
-  <property name="kdenlive:file_hash">c81d842c2032b80acd5c4067b38922ef</property>
- </chain>
- <chain id="chain29" out="00:00:16.200">
-  <property name="length">973</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc9.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">26</property>
-  <property name="kdenlive:control_uuid">{5e415065-4700-4971-be07-e75557357748}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">260205</property>
-  <property name="kdenlive:file_hash">9c4d4234c8dd040298fab56eb0b9b3a2</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain30" out="00:00:13.367">
-  <property name="length">803</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc10.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">27</property>
-  <property name="kdenlive:control_uuid">{dfe46412-2fa2-4775-a6b4-2ecccb833d60}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">214893</property>
-  <property name="kdenlive:file_hash">fcab2f9ecdb2d1ec7c1436ea27faeebb</property>
- </chain>
- <chain id="chain31" out="00:00:11.183">
-  <property name="length">672</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc11.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">28</property>
-  <property name="kdenlive:control_uuid">{6514fbaf-9d55-4861-9ffb-4dda80d54907}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">179949</property>
-  <property name="kdenlive:file_hash">848414b78e2549e260cee9ad96b0c5ca</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain32" out="00:00:08.667">
-  <property name="length">521</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc12.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">29</property>
-  <property name="kdenlive:control_uuid">{832da9e7-c8d1-4b89-8403-386be339ae26}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">139629</property>
-  <property name="kdenlive:file_hash">cab28f58d9ab126d2cb0cbe5fb8678a0</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <filter id="filter15">
-   <property name="iec_scale">0</property>
-   <property name="prefix">meta.audio.track.-1.audio_level.</property>
-   <property name="mlt_service">audiolevel</property>
-   <property name="internal_added">237</property>
-  </filter>
- </chain>
- <chain id="chain33" out="00:00:14.317">
-  <property name="length">860</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc13.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">30</property>
-  <property name="kdenlive:control_uuid">{3eaf51d8-ba33-4d87-a58d-589338b7e57b}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">230253</property>
-  <property name="kdenlive:file_hash">03604cecbf8a5e6b3a078fe291291943</property>
- </chain>
- <chain id="chain34" out="00:00:18.750">
-  <property name="length">1126</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/output/sc2.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">128000</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">31</property>
-  <property name="kdenlive:control_uuid">{d82fc927-4faa-46bb-be5a-c6cb3a42e858}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">301293</property>
-  <property name="kdenlive:file_hash">a66af0c24980d23dc893d4e1ab4a6570</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain35" out="00:01:17.983">
-  <property name="length">4680</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Music/Fireworks.mp3</property>
-  <property name="mlt_service">avformat</property>
-  <property name="meta.media.nb_streams">1</property>
-  <property name="meta.media.0.stream.type">audio</property>
-  <property name="meta.media.0.codec.sample_fmt">fltp</property>
-  <property name="meta.media.0.codec.sample_rate">48000</property>
-  <property name="meta.media.0.codec.channels">2</property>
-  <property name="meta.media.0.codec.layout">stereo</property>
-  <property name="meta.media.0.codec.name">mp3float</property>
-  <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
-  <property name="meta.media.0.codec.bit_rate">140858</property>
-  <property name="meta.attr.0.stream.encoder.markup">Lavc63.24</property>
-  <property name="meta.attr.encoder.markup">Lavf63.16.100</property>
-  <property name="seekable">1</property>
-  <property name="audio_index">0</property>
-  <property name="video_index">-1</property>
-  <property name="astream">0</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">32</property>
-  <property name="kdenlive:control_uuid">{f728a667-9f44-47fb-af09-ff6224ec101f}</property>
-  <property name="kdenlive:clip_type">1</property>
-  <property name="kdenlive:file_size">1373829</property>
-  <property name="kdenlive:file_hash">409491d3668f8c5715aeaae2f4bc4514</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">141 kb/s</property>
-  <property name="kdenlive:monitorPosition">66</property>
- </chain>
- <chain id="chain36" out="00:00:22.333">
-  <property name="length">1341</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/sc6-7.mp4</property>
-  <property name="mlt_service">avformat-novalidate</property>
-  <property name="meta.media.nb_streams">2</property>
-  <property name="meta.media.0.stream.type">video</property>
-  <property name="meta.media.0.stream.frame_rate">60</property>
-  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.width">1920</property>
-  <property name="meta.media.0.codec.height">1080</property>
-  <property name="meta.media.0.codec.rotate">0</property>
-  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
-  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.colorspace">709</property>
-  <property name="meta.media.0.codec.color_trc">1</property>
-  <property name="meta.media.0.codec.name">h264</property>
-  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
-  <property name="meta.media.0.codec.bit_rate">34364</property>
-  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:30:25.000000Z</property>
-  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
-  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
-  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
-  <property name="meta.media.1.stream.type">audio</property>
-  <property name="meta.media.1.codec.sample_fmt">fltp</property>
-  <property name="meta.media.1.codec.sample_rate">48000</property>
-  <property name="meta.media.1.codec.channels">2</property>
-  <property name="meta.media.1.codec.layout">stereo</property>
-  <property name="meta.media.1.codec.name">aac</property>
-  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
-  <property name="meta.media.1.codec.bit_rate">192000</property>
-  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:30:25.000000Z</property>
-  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
-  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
-  <property name="meta.attr.major_brand.markup">iso4</property>
-  <property name="meta.attr.minor_version.markup">0</property>
-  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
-  <property name="meta.attr.creation_time.markup">2026-12-14T23:30:25.000000Z</property>
-  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
-  <property name="seekable">1</property>
-  <property name="meta.media.sample_aspect_num">1</property>
-  <property name="meta.media.sample_aspect_den">1</property>
-  <property name="format">3</property>
-  <property name="audio_index">1</property>
-  <property name="video_index">0</property>
-  <property name="vstream">0</property>
-  <property name="meta.media.frame_rate_num">60</property>
-  <property name="meta.media.frame_rate_den">1</property>
-  <property name="meta.media.colorspace">709</property>
-  <property name="meta.media.color_trc">1</property>
-  <property name="meta.media.has_b_frames">2</property>
-  <property name="meta.media.width">1920</property>
-  <property name="meta.media.height">1080</property>
-  <property name="meta.media.aspect_ratio">1</property>
-  <property name="meta.media.color_range">mpeg</property>
-  <property name="astream">0</property>
-  <property name="meta.media.top_field_first">0</property>
-  <property name="meta.media.progressive">1</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">33</property>
-  <property name="kdenlive:control_uuid">{c130a612-841f-4243-8ac4-c6b090d6ec13}</property>
-  <property name="mute_on_pause">0</property>
-  <property name="kdenlive:clip_type">0</property>
-  <property name="kdenlive:file_size">671954</property>
-  <property name="kdenlive:file_hash">08a35243e3a928449677b6a480c5b46d</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:record_start_frame_1">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">240 kb/s</property>
-  <property name="kdenlive:monitorPosition">54</property>
- </chain>
- <chain id="chain37" out="00:00:10.717">
-  <property name="length">644</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/sc8.mp4</property>
-  <property name="mlt_service">avformat-novalidate</property>
-  <property name="meta.media.nb_streams">2</property>
-  <property name="meta.media.0.stream.type">video</property>
-  <property name="meta.media.0.stream.frame_rate">60</property>
-  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.width">1920</property>
-  <property name="meta.media.0.codec.height">1080</property>
-  <property name="meta.media.0.codec.rotate">0</property>
-  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
-  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.colorspace">709</property>
-  <property name="meta.media.0.codec.color_trc">1</property>
-  <property name="meta.media.0.codec.name">h264</property>
-  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
-  <property name="meta.media.0.codec.bit_rate">34934</property>
-  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:02:14.000000Z</property>
-  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
-  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
-  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
-  <property name="meta.media.1.stream.type">audio</property>
-  <property name="meta.media.1.codec.sample_fmt">fltp</property>
-  <property name="meta.media.1.codec.sample_rate">48000</property>
-  <property name="meta.media.1.codec.channels">2</property>
-  <property name="meta.media.1.codec.layout">stereo</property>
-  <property name="meta.media.1.codec.name">aac</property>
-  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
-  <property name="meta.media.1.codec.bit_rate">192000</property>
-  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:02:14.000000Z</property>
-  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
-  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
-  <property name="meta.attr.major_brand.markup">iso4</property>
-  <property name="meta.attr.minor_version.markup">0</property>
-  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
-  <property name="meta.attr.creation_time.markup">2026-12-14T23:02:14.000000Z</property>
-  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
-  <property name="seekable">1</property>
-  <property name="meta.media.sample_aspect_num">1</property>
-  <property name="meta.media.sample_aspect_den">1</property>
-  <property name="format">3</property>
-  <property name="audio_index">1</property>
-  <property name="video_index">0</property>
-  <property name="vstream">0</property>
-  <property name="meta.media.frame_rate_num">60</property>
-  <property name="meta.media.frame_rate_den">1</property>
-  <property name="meta.media.colorspace">709</property>
-  <property name="meta.media.color_trc">1</property>
-  <property name="meta.media.has_b_frames">2</property>
-  <property name="meta.media.width">1920</property>
-  <property name="meta.media.height">1080</property>
-  <property name="meta.media.aspect_ratio">1</property>
-  <property name="meta.media.color_range">mpeg</property>
-  <property name="astream">0</property>
-  <property name="meta.media.top_field_first">0</property>
-  <property name="meta.media.progressive">1</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">34</property>
-  <property name="kdenlive:control_uuid">{3ebf3869-25be-4762-be4e-e79480e61875}</property>
-  <property name="mute_on_pause">0</property>
-  <property name="kdenlive:clip_type">0</property>
-  <property name="kdenlive:file_size">324849</property>
-  <property name="kdenlive:file_hash">bd10a0ed3921fed1f865142d9b9e64de</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:record_start_frame_1">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">242 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain38" out="00:00:16.217">
-  <property name="length">974</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/sc9.mp4</property>
-  <property name="mlt_service">avformat-novalidate</property>
-  <property name="meta.media.nb_streams">2</property>
-  <property name="meta.media.0.stream.type">video</property>
-  <property name="meta.media.0.stream.frame_rate">60</property>
-  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.width">1920</property>
-  <property name="meta.media.0.codec.height">1080</property>
-  <property name="meta.media.0.codec.rotate">0</property>
-  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
-  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.colorspace">709</property>
-  <property name="meta.media.0.codec.color_trc">1</property>
-  <property name="meta.media.0.codec.name">h264</property>
-  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
-  <property name="meta.media.0.codec.bit_rate">34478</property>
-  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:02:47.000000Z</property>
-  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
-  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
-  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
-  <property name="meta.media.1.stream.type">audio</property>
-  <property name="meta.media.1.codec.sample_fmt">fltp</property>
-  <property name="meta.media.1.codec.sample_rate">48000</property>
-  <property name="meta.media.1.codec.channels">2</property>
-  <property name="meta.media.1.codec.layout">stereo</property>
-  <property name="meta.media.1.codec.name">aac</property>
-  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
-  <property name="meta.media.1.codec.bit_rate">192000</property>
-  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:02:47.000000Z</property>
-  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
-  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
-  <property name="meta.attr.major_brand.markup">iso4</property>
-  <property name="meta.attr.minor_version.markup">0</property>
-  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
-  <property name="meta.attr.creation_time.markup">2026-12-14T23:02:47.000000Z</property>
-  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
-  <property name="seekable">1</property>
-  <property name="meta.media.sample_aspect_num">1</property>
-  <property name="meta.media.sample_aspect_den">1</property>
-  <property name="format">3</property>
-  <property name="audio_index">1</property>
-  <property name="video_index">0</property>
-  <property name="vstream">0</property>
-  <property name="meta.media.frame_rate_num">60</property>
-  <property name="meta.media.frame_rate_den">1</property>
-  <property name="meta.media.colorspace">709</property>
-  <property name="meta.media.color_trc">1</property>
-  <property name="meta.media.has_b_frames">2</property>
-  <property name="meta.media.width">1920</property>
-  <property name="meta.media.height">1080</property>
-  <property name="meta.media.aspect_ratio">1</property>
-  <property name="meta.media.color_range">mpeg</property>
-  <property name="astream">0</property>
-  <property name="meta.media.top_field_first">0</property>
-  <property name="meta.media.progressive">1</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">35</property>
-  <property name="kdenlive:control_uuid">{7f170d54-e73f-440f-9d1a-cd609a54983b}</property>
-  <property name="mute_on_pause">0</property>
-  <property name="kdenlive:clip_type">0</property>
-  <property name="kdenlive:file_size">488902</property>
-  <property name="kdenlive:file_hash">a72996936322487ad3124f7e32e9f610</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:record_start_frame_1">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">240 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
- <chain id="chain39" out="00:00:13.383">
-  <property name="length">804</property>
-  <property name="eof">pause</property>
-  <property name="resource">/home/wnxn/Videos/OBS/sc10.mp4</property>
-  <property name="mlt_service">avformat-novalidate</property>
-  <property name="meta.media.nb_streams">2</property>
-  <property name="meta.media.0.stream.type">video</property>
-  <property name="meta.media.0.stream.frame_rate">60</property>
-  <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.width">1920</property>
-  <property name="meta.media.0.codec.height">1080</property>
-  <property name="meta.media.0.codec.rotate">0</property>
-  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
-  <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
-  <property name="meta.media.0.codec.colorspace">709</property>
-  <property name="meta.media.0.codec.color_trc">1</property>
-  <property name="meta.media.0.codec.name">h264</property>
-  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
-  <property name="meta.media.0.codec.bit_rate">34791</property>
-  <property name="meta.attr.0.stream.creation_time.markup">2026-12-14T23:05:42.000000Z</property>
-  <property name="meta.attr.0.stream.handler_name.markup">OBS Video Handler</property>
-  <property name="meta.attr.0.stream.encoder.markup">obs_x264</property>
-  <property name="meta.attr.0.stream.name.markup">simple_video_recording</property>
-  <property name="meta.media.1.stream.type">audio</property>
-  <property name="meta.media.1.codec.sample_fmt">fltp</property>
-  <property name="meta.media.1.codec.sample_rate">48000</property>
-  <property name="meta.media.1.codec.channels">2</property>
-  <property name="meta.media.1.codec.layout">stereo</property>
-  <property name="meta.media.1.codec.name">aac</property>
-  <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
-  <property name="meta.media.1.codec.bit_rate">192000</property>
-  <property name="meta.attr.1.stream.creation_time.markup">2026-12-14T23:05:42.000000Z</property>
-  <property name="meta.attr.1.stream.handler_name.markup">OBS Audio Handler</property>
-  <property name="meta.attr.1.stream.name.markup">simple_aac_recording0</property>
-  <property name="meta.attr.major_brand.markup">iso4</property>
-  <property name="meta.attr.minor_version.markup">0</property>
-  <property name="meta.attr.compatible_brands.markup">iso4isomobs1iso2avc1mp41</property>
-  <property name="meta.attr.creation_time.markup">2026-12-14T23:05:42.000000Z</property>
-  <property name="meta.attr.encoder.markup">OBS Studio (33.0.3)</property>
-  <property name="seekable">1</property>
-  <property name="meta.media.sample_aspect_num">1</property>
-  <property name="meta.media.sample_aspect_den">1</property>
-  <property name="format">3</property>
-  <property name="audio_index">1</property>
-  <property name="video_index">0</property>
-  <property name="vstream">0</property>
-  <property name="meta.media.frame_rate_num">60</property>
-  <property name="meta.media.frame_rate_den">1</property>
-  <property name="meta.media.colorspace">709</property>
-  <property name="meta.media.color_trc">1</property>
-  <property name="meta.media.has_b_frames">2</property>
-  <property name="meta.media.width">1920</property>
-  <property name="meta.media.height">1080</property>
-  <property name="meta.media.aspect_ratio">1</property>
-  <property name="meta.media.color_range">mpeg</property>
-  <property name="astream">0</property>
-  <property name="meta.media.top_field_first">0</property>
-  <property name="meta.media.progressive">1</property>
-  <property name="kdenlive:folderid">-1</property>
-  <property name="kdenlive:id">36</property>
-  <property name="kdenlive:control_uuid">{47cea9fe-4176-4f64-9789-050e92efbf53}</property>
-  <property name="mute_on_pause">0</property>
-  <property name="kdenlive:clip_type">0</property>
-  <property name="kdenlive:file_size">404655</property>
-  <property name="kdenlive:file_hash">7c42281d531a0bea7aa4254ee61295bd</property>
-  <property name="kdenlive:record_start_frame">-1</property>
-  <property name="kdenlive:record_start_frame_1">-1</property>
-  <property name="kdenlive:kextractor">1</property>
-  <property name="kdenlive:meta.extractor.Bitrate:">241 kb/s</property>
-  <property name="kdenlive:monitorPosition">0</property>
- </chain>
  <playlist id="main_bin">
   <property name="kdenlive:folder.-1.2">Sequences</property>
   <property name="kdenlive:sequenceFolder">2</property>
+  <property name="kdenlive:docproperties.activetimeline">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
   <property name="kdenlive:docproperties.audioChannels">2</property>
   <property name="kdenlive:docproperties.binsort">100</property>
   <property name="kdenlive:docproperties.browserurl">/home/wnxn/Videos/</property>
@@ -2491,6 +2445,8 @@
 ]
 </property>
   <property name="kdenlive:docproperties.kdenliveversion">26.12.0</property>
+  <property name="kdenlive:docproperties.lastsavefolder">/home/wnxn/AIResProj/video</property>
+  <property name="kdenlive:docproperties.opensequences">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
   <property name="kdenlive:docproperties.patchversion">1</property>
   <property name="kdenlive:docproperties.previewextension"/>
   <property name="kdenlive:docproperties.previewparameters"/>
@@ -2501,8 +2457,27 @@
   <property name="kdenlive:docproperties.proxyminsize">1000</property>
   <property name="kdenlive:docproperties.proxyparams"/>
   <property name="kdenlive:docproperties.proxyresize">640</property>
+  <property name="kdenlive:docproperties.rendercategory">generic</property>
+  <property name="kdenlive:docproperties.rendercustomquality">-1</property>
+  <property name="kdenlive:docproperties.renderendguide">-1</property>
+  <property name="kdenlive:docproperties.renderexportaudio">0</property>
+  <property name="kdenlive:docproperties.renderfullcolorrange">0</property>
+  <property name="kdenlive:docproperties.rendermode">0</property>
+  <property name="kdenlive:docproperties.renderplay">0</property>
+  <property name="kdenlive:docproperties.renderpreview">0</property>
+  <property name="kdenlive:docproperties.renderprofile">MP4-H264/AAC</property>
+  <property name="kdenlive:docproperties.renderrescale">0</property>
+  <property name="kdenlive:docproperties.renderrescaleheight">540</property>
+  <property name="kdenlive:docproperties.renderrescalewidth">960</property>
+  <property name="kdenlive:docproperties.renderspeed">6</property>
+  <property name="kdenlive:docproperties.renderstartguide">-1</property>
+  <property name="kdenlive:docproperties.renderstemaudio">0</property>
+  <property name="kdenlive:docproperties.rendertcoverlay">0</property>
+  <property name="kdenlive:docproperties.rendertctype">-1</property>
+  <property name="kdenlive:docproperties.rendertwopass">0</property>
+  <property name="kdenlive:docproperties.renderurl">/home/wnxn/Videos/video.mp4</property>
   <property name="kdenlive:docproperties.seekOffset">30000</property>
-  <property name="kdenlive:docproperties.sessionid">{1a36976d-2da4-4895-ba98-de056f06fae9}</property>
+  <property name="kdenlive:docproperties.sessionid">{711ce01f-e9ce-4cd3-bb05-204b62683055}</property>
   <property name="kdenlive:docproperties.storagetype">1</property>
   <property name="kdenlive:docproperties.tag1">#ff0000:Red</property>
   <property name="kdenlive:docproperties.tag2">#00ff00:Green</property>
@@ -2516,8 +2491,6 @@
   <property name="kdenlive:extraBins">project_bin:-1:0</property>
   <property name="kdenlive:documentnotes"/>
   <property name="kdenlive:documentnotesversion">2</property>
-  <property name="kdenlive:docproperties.opensequences">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
-  <property name="kdenlive:docproperties.activetimeline">{4a9d5e90-81e9-43e0-aed9-90fc377c40df}</property>
   <property name="kdenlive:docproperties.layout">{
     "allDockWidgets": [
         {
@@ -2898,10 +2871,10 @@
             "lastCloseReason": 2,
             "lastPosition": {
                 "lastFloatingGeometry": {
-                    "height": 611,
+                    "height": 304,
                     "width": 678,
                     "x": 12,
-                    "y": 70
+                    "y": 35
                 },
                 "lastOverlayedGeometries": [],
                 "placeholders": [
@@ -3038,10 +3011,10 @@
         "notes_widget",
         "media_browser",
         "onlineresources",
-        "effect_stack",
         "effect_list",
         "transition_list",
         "undo_history",
+        "mixer",
         "vectorscope",
         "waveform",
         "rgb_parade",
@@ -3060,26 +3033,62 @@
             "isVisible": true,
             "multiSplitterLayout": {
                 "frames": {
-                    "148975": {
+                    "7874": {
                         "currentTabIndex": 0,
                         "dockWidgets": [
-                            "projectmonitor",
-                            "textedit",
-                            "notes_widget"
+                            "clipmonitor",
+                            "library"
                         ],
                         "geometry": {
-                            "height": 385,
+                            "height": 529,
                             "width": 660,
-                            "x": 1254,
+                            "x": 594,
                             "y": 0
                         },
-                        "id": "148975",
+                        "id": "7874",
                         "isNull": false,
                         "mainWindowUniqueName": "KdenliveKDDock",
-                        "objectName": "projectmonitor",
+                        "objectName": "clipmonitor",
                         "options": 0
                     },
-                    "149078": {
+                    "7938": {
+                        "currentTabIndex": 1,
+                        "dockWidgets": [
+                            "mixer",
+                            "effect_stack",
+                            "timeremap",
+                            "subtitles"
+                        ],
+                        "geometry": {
+                            "height": 393,
+                            "width": 390,
+                            "x": 1524,
+                            "y": 529
+                        },
+                        "id": "7938",
+                        "isNull": false,
+                        "mainWindowUniqueName": "KdenliveKDDock",
+                        "objectName": "effect_stack",
+                        "options": 0
+                    },
+                    "8076": {
+                        "currentTabIndex": 0,
+                        "dockWidgets": [
+                            "timeline"
+                        ],
+                        "geometry": {
+                            "height": 393,
+                            "width": 1524,
+                            "x": 0,
+                            "y": 529
+                        },
+                        "id": "8076",
+                        "isNull": false,
+                        "mainWindowUniqueName": "KdenliveKDDock",
+                        "objectName": "timeline",
+                        "options": 0
+                    },
+                    "8109": {
                         "currentTabIndex": 0,
                         "dockWidgets": [
                             "project_bin",
@@ -3089,70 +3098,34 @@
                             "undo_history"
                         ],
                         "geometry": {
-                            "height": 385,
+                            "height": 529,
                             "width": 594,
                             "x": 0,
                             "y": 0
                         },
-                        "id": "149078",
+                        "id": "8109",
                         "isNull": false,
                         "mainWindowUniqueName": "KdenliveKDDock",
                         "objectName": "project_bin",
                         "options": 0
                     },
-                    "149263": {
+                    "8290": {
                         "currentTabIndex": 0,
                         "dockWidgets": [
-                            "mixer",
-                            "effect_stack",
-                            "timeremap",
-                            "subtitles"
+                            "projectmonitor",
+                            "textedit",
+                            "notes_widget"
                         ],
                         "geometry": {
-                            "height": 537,
-                            "width": 390,
-                            "x": 1524,
-                            "y": 385
-                        },
-                        "id": "149263",
-                        "isNull": false,
-                        "mainWindowUniqueName": "KdenliveKDDock",
-                        "objectName": "mixer",
-                        "options": 0
-                    },
-                    "149405": {
-                        "currentTabIndex": 0,
-                        "dockWidgets": [
-                            "clipmonitor",
-                            "library"
-                        ],
-                        "geometry": {
-                            "height": 385,
+                            "height": 529,
                             "width": 660,
-                            "x": 594,
+                            "x": 1254,
                             "y": 0
                         },
-                        "id": "149405",
+                        "id": "8290",
                         "isNull": false,
                         "mainWindowUniqueName": "KdenliveKDDock",
-                        "objectName": "clipmonitor",
-                        "options": 0
-                    },
-                    "149473": {
-                        "currentTabIndex": 0,
-                        "dockWidgets": [
-                            "timeline"
-                        ],
-                        "geometry": {
-                            "height": 537,
-                            "width": 1524,
-                            "x": 0,
-                            "y": 385
-                        },
-                        "id": "149473",
-                        "isNull": false,
-                        "mainWindowUniqueName": "KdenliveKDDock",
-                        "objectName": "timeline",
+                        "objectName": "projectmonitor",
                         "options": 0
                     }
                 },
@@ -3205,12 +3178,12 @@
                                             }
                                         },
                                         {
-                                            "guestId": "149078",
+                                            "guestId": "8109",
                                             "isContainer": false,
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 385,
+                                                    "height": 529,
                                                     "width": 594,
                                                     "x": 0,
                                                     "y": 0
@@ -3227,12 +3200,12 @@
                                             }
                                         },
                                         {
-                                            "guestId": "149405",
+                                            "guestId": "7874",
                                             "isContainer": false,
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 385,
+                                                    "height": 529,
                                                     "width": 660,
                                                     "x": 594,
                                                     "y": 0
@@ -3249,12 +3222,12 @@
                                             }
                                         },
                                         {
-                                            "guestId": "148975",
+                                            "guestId": "8290",
                                             "isContainer": false,
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 385,
+                                                    "height": 529,
                                                     "width": 660,
                                                     "x": 1254,
                                                     "y": 0
@@ -3402,7 +3375,7 @@
                                     "orientation": 1,
                                     "sizingInfo": {
                                         "geometry": {
-                                            "height": 385,
+                                            "height": 529,
                                             "width": 1914,
                                             "x": 0,
                                             "y": 0
@@ -3415,18 +3388,18 @@
                                             "height": 337,
                                             "width": 1004
                                         },
-                                        "percentageWithinParent": 0.4184938036224976
+                                        "percentageWithinParent": 0.5741056218057922
                                     }
                                 },
                                 {
                                     "children": [
                                         {
-                                            "guestId": "149473",
+                                            "guestId": "8076",
                                             "isContainer": false,
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 537,
+                                                    "height": 393,
                                                     "width": 1524,
                                                     "x": 0,
                                                     "y": 0
@@ -3443,12 +3416,12 @@
                                             }
                                         },
                                         {
-                                            "guestId": "149263",
+                                            "guestId": "7938",
                                             "isContainer": false,
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 537,
+                                                    "height": 393,
                                                     "width": 390,
                                                     "x": 1524,
                                                     "y": 0
@@ -3470,10 +3443,10 @@
                                     "orientation": 1,
                                     "sizingInfo": {
                                         "geometry": {
-                                            "height": 537,
+                                            "height": 393,
                                             "width": 1914,
                                             "x": 0,
-                                            "y": 385
+                                            "y": 529
                                         },
                                         "maxSizeHint": {
                                             "height": 524314,
@@ -3483,7 +3456,7 @@
                                             "height": 250,
                                             "width": 356
                                         },
-                                        "percentageWithinParent": 0.5815061963775023
+                                        "percentageWithinParent": 0.42589437819420783
                                     }
                                 }
                             ],
@@ -3573,36 +3546,13 @@
     ],
     "serializationVersion": 3
 }</property>
-  <property name="kdenlive:docproperties.lastsavefolder">/home/wnxn/AIResProj/video</property>
-  <property name="kdenlive:docproperties.rendercategory">generic</property>
-  <property name="kdenlive:docproperties.rendercustomquality">-1</property>
-  <property name="kdenlive:docproperties.renderendguide">-1</property>
-  <property name="kdenlive:docproperties.renderexportaudio">0</property>
-  <property name="kdenlive:docproperties.renderfullcolorrange">0</property>
-  <property name="kdenlive:docproperties.rendermode">0</property>
-  <property name="kdenlive:docproperties.renderplay">0</property>
-  <property name="kdenlive:docproperties.renderpreview">0</property>
-  <property name="kdenlive:docproperties.renderprofile">MP4-H264/AAC</property>
-  <property name="kdenlive:docproperties.renderrescale">0</property>
-  <property name="kdenlive:docproperties.renderrescaleheight">540</property>
-  <property name="kdenlive:docproperties.renderrescalewidth">960</property>
-  <property name="kdenlive:docproperties.renderspeed">6</property>
-  <property name="kdenlive:docproperties.renderstartguide">-1</property>
-  <property name="kdenlive:docproperties.renderstemaudio">0</property>
-  <property name="kdenlive:docproperties.rendertcoverlay">0</property>
-  <property name="kdenlive:docproperties.rendertctype">-1</property>
-  <property name="kdenlive:docproperties.rendertwopass">0</property>
-  <property name="kdenlive:docproperties.renderurl">/home/wnxn/Videos/video.mp4</property>
   <property name="xml_retain">1</property>
-  <entry in="00:00:00.000" out="00:00:00.000" producer="{4a9d5e90-81e9-43e0-aed9-90fc377c40df}"/>
   <entry in="00:00:00.000" out="00:14:07.400" producer="chain20"/>
   <entry in="00:00:00.000" out="00:00:12.167" producer="chain21"/>
   <entry in="00:00:00.000" out="00:00:18.750" producer="chain22"/>
   <entry in="00:00:00.000" out="00:00:12.933" producer="chain23"/>
   <entry in="00:00:00.000" out="00:00:24.750" producer="chain24"/>
   <entry in="00:00:00.000" out="00:00:28.150" producer="chain25"/>
-  <entry in="00:00:00.000" out="00:00:26.567" producer="chain26"/>
-  <entry in="00:00:00.000" out="00:00:06.533" producer="chain27"/>
   <entry in="00:00:00.000" out="00:00:10.700" producer="chain28"/>
   <entry in="00:00:00.000" out="00:00:16.200" producer="chain29"/>
   <entry in="00:00:00.000" out="00:00:13.367" producer="chain30"/>
@@ -3615,9 +3565,10 @@
   <entry in="00:00:00.000" out="00:00:10.717" producer="chain37"/>
   <entry in="00:00:00.000" out="00:00:16.217" producer="chain38"/>
   <entry in="00:00:00.000" out="00:00:13.383" producer="chain39"/>
+  <entry in="00:00:00.000" out="00:02:41.267" producer="tractor6"/>
  </playlist>
- <tractor id="tractor6" in="00:00:00.000" out="00:02:41.250">
+ <tractor id="tractor7" in="00:00:00.000" out="00:02:41.250">
   <property name="kdenlive:projectTractor">1</property>
-  <track in="00:00:00.000" out="00:02:41.250" producer="{4a9d5e90-81e9-43e0-aed9-90fc377c40df}"/>
+  <track in="00:00:00.000" out="00:02:41.250" producer="tractor6"/>
  </tractor>
 </mlt>
