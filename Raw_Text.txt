@@ -1,7 +1,8 @@
 Embark Studios uses text-to-speech (TTS) technology, in its multiplayer shooter THE FINALS,
-in order to generate in-game voices, including character dialogues, character call-outs and commentator voices.
+in order to generate in-game voices, including character dialogues, character call-outs and commentator voices in real time.
+here is a fragment of their official video showing an example of how it looks:
 
-
+//paste the footage here. link: https://youtu.be/eA9_Q6d2H-g?si=cxJhR6sn2zxwLMsd
 
 1. How does Embark use AI?
 
