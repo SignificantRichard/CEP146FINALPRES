@@ -1,0 +1,69 @@
+Give this to the AI
+
+Evaluate my college project independently using the GitHub repository and YouTube video below.
+
+GitHub: https://github.com/SignificantRichard/CEP146FINALPRES/tree/main
+
+YouTube: https://youtu.be/YLUvaI-S1Vw
+
+I will provide the official grading rubric below.
+
+[PASTE OFFICIAL GRADING RUBRIC HERE]
+
+Grade every category separately, following the exact scoring ranges in the rubric.
+
+For every category:
+- Give a numerical grade.
+- Identify the corresponding rubric level.
+- Explain the reasoning.
+- Identify strengths and weaknesses.
+- Explain what would be necessary to receive full marks.
+
+Inspect the actual project files, commit history, contributors, branches, Issues, pull requests, Discussions, presentation and supporting documents.
+
+Do not assume missing work exists. Do not invent evidence. If you cannot access something, explain that limitation.
+
+Evaluate independently. Do not try to give me a higher grade simply to be encouraging.
+
+Finish with a total estimated grade, an explanation of the biggest deductions and an assessment of your confidence.
+
+Overview
+Category	Weight	Summary
+A. Content & Presentation	2%	Quality of your AI topic, video, and discussion question
+B. GitHub Usage & Collaboration	2%	How well your team used GitHub throughout the project
+C. AI Evaluation Setup	2%	How you set up prompts and submitted your project to 2 AI models
+D. AI Grading Reflection	2%	Your reflection on what the AI said about your project
+E. AI Research Reflection	2%	Your reflection on how AI helped or did not help your research
+Total	10%	
+A. Content & Presentation — 2%
+Level	Score	What It Looks Like
+Excellent	1.8–2.0%	Topic is recent and clearly relevant to AI. Information is accurate and well-explained. Video is engaging, well-organized, and within the 2:30–3:00 minute limit. All team members appear and speak. Discussion question is thoughtful and meaningful.
+Good	1.4–1.7%	Topic is relevant. Most information is accurate. Video is mostly clear and close to the time limit. Most team members participate. Discussion question is present.
+Satisfactory	1.0–1.3%	Topic is somewhat related to AI. Some information may be missing or unclear. Video is present but may be too short, too long, or poorly organized.
+Needs Improvement	Below 1.0%	Topic is unclear or unrelated to AI. Video is missing, very poor quality, or too short to be graded. Discussion question is missing.
+B. GitHub Usage & Collaboration — 2%
+Level	Score	What It Looks Like
+Excellent	1.8–2.0%	Repository is organized and easy to navigate. All team members have meaningful commits. Branches and pull requests are used properly. Issues are created, assigned, and closed. GitHub Discussions are used for team communication and peer responses. README is complete with all required information.
+Good	1.4–1.7%	Repository is mostly organized. Most team members have commits. Some use of Issues, branches, or pull requests. README is mostly complete. Some Discussion activity.
+Satisfactory	1.0–1.3%	Repository exists with files uploaded. Some collaboration visible but limited. README is incomplete. Little use of GitHub collaboration features.
+Needs Improvement	Below 1.0%	Repository is missing, empty, or only one person committed. No Issues, branches, or pull requests. No evidence of GitHub collaboration features being used.
+⚠️ Reminder: All team discussions, task assignments, and peer responses must happen using GitHub features. Work done in group chats, email, or other tools outside of GitHub will not count as collaboration evidence.
+
+C. AI Evaluation Setup — 2%
+Level	Score	What It Looks Like
+Excellent	1.8–2.0%	Project was submitted to 2 different AI models. Full prompts are saved and clearly visible in the repository. Grading rubric was included in the prompts. AI responses are saved in full. Prompts are thoughtful, specific, and clearly written. The student's own words were used — not just a copy of the sample.
+Good	1.4–1.7%	2 AI models were used. Prompts are present but may be vague or very close to the sample template. Most responses are saved.
+Satisfactory	1.0–1.3%	Only 1 AI model was used, or the prompts are very basic (just a link, no rubric). Responses are saved but incomplete.
+Needs Improvement	Below 1.0%	No AI evaluation was done, or no prompts and responses were saved in the repository.
+D. AI Grading Reflection — 2%
+Level	Score	What It Looks Like
+Excellent	1.8–2.0%	Reflection follows the required structure (A1–A5). Both AI results are clearly summarized. The group compares the two results and points out real differences or similarities. The group shares a clear, honest opinion about whether they agree with the AI's grade — with specific reasons. Shows genuine critical thinking.
+Good	1.4–1.7%	Most required sections are present. AI results are summarized. Some comparison is made. A personal opinion is included but may not be fully explained.
+Satisfactory	1.0–1.3%	Reflection is present but short. AI results are mentioned but not compared. Personal opinion is vague or missing. Some required sections are missing.
+Needs Improvement	Below 1.0%	Reflection is missing or just a few sentences. AI grading results are not discussed. No opinion is given. Required structure is not followed.
+E. AI Research Reflection — 2%
+Level	Score	What It Looks Like
+Excellent	1.8–2.0%	Reflection follows the required structure (B1–B4). Specific examples are given for what worked and what did not. The group honestly discusses times AI gave wrong or unhelpful information. The final reflection shows real learning about AI's limitations and usefulness as a tool.
+Good	1.4–1.7%	Most required sections are present. Examples are given but may lack detail. Some honest discussion of AI limitations.
+Satisfactory	1.0–1.3%	Reflection is present but short or only lists which AI tools were used. No real examples or critical thinking about AI limitations.
+Needs Improvement	Below 1.0%	Reflection is missing or only one or two sentences. No examples are given. No genuine reflection on the AI research experience.
